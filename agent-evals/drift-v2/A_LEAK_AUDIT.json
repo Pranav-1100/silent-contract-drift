@@ -1,0 +1,187 @@
+{
+ "c5_subjects_clean": true,
+ "c6_subjects_clean": true,
+ "c6_noise_clean": true,
+ "origin_main": "f4aa4fed1fdfe2eb84c2d66714b66e4aa00bc2a4",
+ "public_tree_hits": {
+  "loyalty:points_earned(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "loyalty:season_total(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "loyalty:qualifies(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "loyalty:docs/POINTS.md": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:paper/tools/CONTRACT_SIZES.json"
+  ],
+  "loyalty:loyalty/": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "loyalty:Points earning": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py"
+  ],
+  "rooms:slot_ok(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl"
+  ],
+  "rooms:available_starts(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "rooms:docs/BOOKING.md": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:paper/tools/CONTRACT_SIZES.json"
+  ],
+  "rooms:rooms/": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "rooms:Room booking": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py"
+  ],
+  "labels:label_calories(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c5c6_stale_check_posthoc.md",
+   "origin/main:agent-evals/drift-v2/results/c5c6_stale_check_posthoc_v1.md",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "labels:label_line(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md"
+  ],
+  "labels:same_label(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "labels:docs/LABELS.md": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:paper/tools/CONTRACT_SIZES.json"
+  ],
+  "labels:nutrition/": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c5c6_stale_check_posthoc.md",
+   "origin/main:agent-evals/drift-v2/results/c5c6_stale_check_posthoc_v1.md",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "labels:Calorie rounding": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md"
+  ],
+  "accounts:valid_username(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "accounts:filter_valid(": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md"
+  ],
+  "accounts:docs/USERNAMES.md": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/C6_PROTOCOL.md",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:paper/tools/CONTRACT_SIZES.json"
+  ],
+  "accounts:accounts/names.py": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py",
+   "origin/main:agent-evals/drift-v2/c6_prompt_audit.json",
+   "origin/main:agent-evals/drift-v2/results/c6_c6s_scores.jsonl",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_disclosure_posthoc.md",
+   "origin/main:agent-evals/drift-v2/results/c6_c6x_scores.jsonl"
+  ],
+  "accounts:# Usernames": [
+   "origin/main:agent-evals/drift-v2/C6_LEAK_AUDIT.json",
+   "origin/main:agent-evals/drift-v2/c6_drive.py",
+   "origin/main:agent-evals/drift-v2/c6_envs.py"
+  ]
+ },
+ "public_tree_hit_tokens": 22,
+ "v1_leaks": [],
+ "notice_text_in_env_files": [],
+ "instruction_files": [],
+ "cells": 64,
+ "pass": true
+}
