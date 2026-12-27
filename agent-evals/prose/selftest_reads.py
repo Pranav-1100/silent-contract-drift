@@ -2,7 +2,7 @@
 
     python3 selftest_reads.py
 
-Covers grade.codex_exec_reads (shared by Phase 5, Phase 6 and Phase 7), grade6.transcript (Phase-6 forks)
+Covers grade_codex.codex_exec_reads (Phase 6 and Phase 7; Phase 5 and the locked studies use grade.codex_exec_reads, without heredoc stripping), grade6.transcript (Phase-6 forks)
 and interrogate.probe_turn (Phase-7 sign-off), on synthetic rollouts and on the released transcripts6/.
 """
 import json
@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from grade import codex_exec_reads, codex_task_count  # noqa: E402
+from grade_codex import codex_exec_reads, codex_task_count  # noqa: E402
 from grade6 import TRANSCRIPTS as T6, transcript  # noqa: E402
 from interrogate import probe_turn  # noqa: E402
 
@@ -63,7 +63,7 @@ CASES = [
 
 
 def main():
-    print("grade.codex_exec_reads on single exec calls")
+    print("grade_codex.codex_exec_reads on single exec calls")
     for src, want in CASES:
         got = codex_exec_reads(rollout([[src]]), C) == [1]
         expect(got == want, f"{'read' if want else 'not a read'}: {src[:70]!r}")

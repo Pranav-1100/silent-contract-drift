@@ -43,3 +43,10 @@ agent-evals/mech/results/scale-g12-replay.jsonl
 paper/main.blg
 agent-evals/drift-v2/results/c4_*_sessions.jsonl
 agent-evals/drift-v2/c0/
+
+# LaTeX build files (main.pdf is kept)
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out

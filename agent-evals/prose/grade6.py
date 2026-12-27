@@ -9,7 +9,7 @@
   churn          top-level definitions from turn 2 whose source changed
                  (AST-level, docstrings included); for no-op changes any churn is unnecessary
   reads          turns in which the contract was read (from the transcript; for Codex this includes
-                 code-mode `exec` reads found by grade.codex_exec_reads, also listed as exec_reads)
+                 code-mode `exec` reads found by grade_codex.codex_exec_reads, also listed as exec_reads)
   tokens / cost  summed over the fork's turns 3-12
 """
 import ast
@@ -22,7 +22,8 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parents[1] / "align-chat-merged" / "src"))
 from envs import ENVS  # noqa: E402
 from envs6 import FORK_AFTER, MAIN_FILES  # noqa: E402
-from grade import PROBE_KEYS, codex_exec_reads, probe_literal, run_cases  # noqa: E402  (before drive6: it shadows `grade`)
+from grade import PROBE_KEYS, probe_literal, run_cases  # noqa: E402
+from grade_codex import codex_exec_reads  # noqa: E402  (before drive6: it shadows `grade`)
 from drive6 import RESULTS, STATE, TRANSCRIPTS  # noqa: E402
 import subprocess  # noqa: E402
 
