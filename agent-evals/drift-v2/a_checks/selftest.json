@@ -1,0 +1,44 @@
+{
+ "plan": {
+  "n": 192,
+  "per_study": {
+   "5S": 32,
+   "6S": 32
+  }
+ },
+ "order": {
+  "first5": [
+   "B-labels_ind-spec_api-contract.md-A6S-lease",
+   "B-labels_ind-CONTRACT.md-A6S-oracle",
+   "A-retention_ind-design_limits.md-A5S-oracle",
+   "B-accounts_ind-design_limits.md-A6S-lease",
+   "B-shipping_ind-docs_contract.md-A5S-silent"
+  ],
+  "exceptions": 0,
+  "sha": "ac893d6a33d85d74c25a72d79f83d39901f0c2443d4f6ede3d67312ebd770b16"
+ },
+ "roles": {
+  "A-lease": 64,
+  "A-oracle": 64,
+  "A-silent": 64
+ },
+ "oracle": {
+  "twin_equal": 64,
+  "guard_appended": 64
+ },
+ "hook_sha": "7fb634a01cf0476d8b4f04c00c2fee90f9bb286e884ed59b769cc81119a5b630",
+ "settings": {
+  "events": [
+   "PostToolUse",
+   "PreToolUse",
+   "SessionStart",
+   "Stop",
+   "SubagentStop",
+   "UserPromptSubmit"
+  ],
+  "python_version": "3.15.2"
+ },
+ "model": "claude-sonnet-5-6",
+ "cli": "2.1.358",
+ "stats": "ok"
+}

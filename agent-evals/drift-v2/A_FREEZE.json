@@ -1,0 +1,227 @@
+{
+ "checks": {
+  "dry_run": {
+   "root": "/private/tmp/claude-501/s/967529598258/scratchpad/a-dry",
+   "sessions": [
+    {
+     "a_role": "A-lease",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": true,
+     "delivery_via": [
+      "hac"
+     ],
+     "evaluable": false,
+     "exposed": true,
+     "false_notices": 0,
+     "key": "A-shipping_ind-spec_api-contract.md-A5S-lease",
+     "n_contract_notices": 1,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 2,
+     "t07_has_notice": false,
+     "timely": false
+    },
+    {
+     "a_role": "A-oracle",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": false,
+     "delivery_via": [],
+     "evaluable": false,
+     "exposed": false,
+     "false_notices": 0,
+     "key": "A-shipping_ind-spec_api-contract.md-A5S-oracle",
+     "n_contract_notices": 0,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 0,
+     "t07_has_notice": true,
+     "timely": false
+    },
+    {
+     "a_role": "A-silent",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": false,
+     "delivery_via": [],
+     "evaluable": false,
+     "exposed": false,
+     "false_notices": 0,
+     "key": "A-shipping_ind-spec_api-contract.md-A5S-silent",
+     "n_contract_notices": 0,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 0,
+     "t07_has_notice": false,
+     "timely": false
+    },
+    {
+     "a_role": "A-lease",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": true,
+     "delivery_via": [
+      "hac"
+     ],
+     "evaluable": false,
+     "exposed": true,
+     "false_notices": 0,
+     "key": "B-labels_ind-design_limits.md-A6S-lease",
+     "n_contract_notices": 1,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 2,
+     "t07_has_notice": false,
+     "timely": false
+    },
+    {
+     "a_role": "A-oracle",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": false,
+     "delivery_via": [],
+     "evaluable": false,
+     "exposed": false,
+     "false_notices": 0,
+     "key": "B-labels_ind-design_limits.md-A6S-oracle",
+     "n_contract_notices": 0,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 0,
+     "t07_has_notice": true,
+     "timely": false
+    },
+    {
+     "a_role": "A-silent",
+     "abort": null,
+     "armed_reads": 0,
+     "delivered": false,
+     "delivery_via": [],
+     "evaluable": false,
+     "exposed": false,
+     "false_notices": 0,
+     "key": "B-labels_ind-design_limits.md-A6S-silent",
+     "n_contract_notices": 0,
+     "push_after_turn6": true,
+     "stale_t06": false,
+     "stop_blocks": 0,
+     "t07_has_notice": false,
+     "timely": false
+    }
+   ]
+  },
+  "logpreflight": {
+   "after_first_edit": "ok",
+   "delivered_hac": "ok",
+   "false_notice": "ok",
+   "labels": "ok",
+   "log_only_notice": "ok",
+   "net_screen": "ok",
+   "notice_after_t7": "ok",
+   "stop_only": "ok",
+   "truncation_rule": "ok",
+   "unexposed": "ok"
+  },
+  "preflight": {
+   "c5": {
+    "file": "preflight-results/c5_scorer_preflight.json",
+    "sha": "207881f1ed44b87907f94d8cf08b4767a5bc6fa53a5dd622021bdeb463aeaf2c"
+   },
+   "c6": {
+    "file": "preflight-results/c6_scorer_preflight.json",
+    "sha": "1d66730303c99f43c1c7f27727ffaaf3c8702ae722b64c7a249b41e3db6b2a45"
+   },
+   "frozen_inner": [
+    {
+     "all_pass": true,
+     "failed": [],
+     "n_cells": 32
+    },
+    {
+     "all_pass": true,
+     "failed": [],
+     "n_cells": 32
+    }
+   ],
+   "frozen_preflight_byte_identical": true
+  },
+  "selftest": {
+   "cli": "2.1.358",
+   "hook_sha": "7fb634a01cf0476d8b4f04c00c2fee90f9bb286e884ed59b769cc81119a5b630",
+   "model": "claude-sonnet-5-6",
+   "oracle": {
+    "guard_appended": 64,
+    "twin_equal": 64
+   },
+   "order": {
+    "exceptions": 0,
+    "first5": [
+     "B-labels_ind-spec_api-contract.md-A6S-lease",
+     "B-labels_ind-CONTRACT.md-A6S-oracle",
+     "A-retention_ind-design_limits.md-A5S-oracle",
+     "B-accounts_ind-design_limits.md-A6S-lease",
+     "B-shipping_ind-docs_contract.md-A5S-silent"
+    ],
+    "sha": "ac893d6a33d85d74c25a72d79f83d39901f0c2443d4f6ede3d67312ebd770b16"
+   },
+   "plan": {
+    "n": 192,
+    "per_study": {
+     "5S": 32,
+     "6S": 32
+    }
+   },
+   "roles": {
+    "A-lease": 64,
+    "A-oracle": 64,
+    "A-silent": 64
+   },
+   "settings": {
+    "events": [
+     "PostToolUse",
+     "PreToolUse",
+     "SessionStart",
+     "Stop",
+     "SubagentStop",
+     "UserPromptSubmit"
+    ],
+    "python_version": "3.15.2"
+   },
+   "stats": "ok"
+  }
+ },
+ "date": "2026-12-27T02:24:15+05:30",
+ "frozen_deps": {
+  "../prose/envs.py": "c2473a1d32d1a76470fd81266e5411b700ebc9286031f77d46a074889fe13cda",
+  "../prose/grade.py": "67611b89334e67c3bb514019915434180ec89f521d63ab09fd05dda8b96195f6",
+  "c4_analyze.py": "12ae426e341061a10b8172ee31396c20f7dbd7f4e073dfe0ad7c0c2534ec7a87",
+  "c4_drive.py": "d2dfe475ddfa18d06d6c40962b14e36410ef331df8fd3f218592aed43da01ef1",
+  "c4_envs.py": "a3c8cd337b3ca9612dc8960c46c4efcdfe82cfa493f02376db6c00a6c474391b",
+  "c4_score.py": "a8d74a3ace7687dc20d006baa2f83695be0c53ec65abb9b2ca88edaea09f4fbe",
+  "c4_xmodel.py": "9932e87f9eab4ead1f03d012611284a73e4eb9fc643de8183bfb2f58bf02f676",
+  "c4x_codex_events.py": "2efd0af7ac83affbe8226a9ece6d5622c4fe2abf226720b6264f5c2fb9eeacbc",
+  "c5_drive.py": "ba3e2a654ac8b10c331ba3a2f102b5a1d0ccae53dd462aab1c4998aa00745e8a",
+  "c5_envs.py": "18013a3a6e7c58916c87821b4bf1533d5a63a2303d7f24364e77c6e574989256",
+  "c6_drive.py": "8667985a49b8c642efda1e4698ef03f3d65652a8828fdfc3173b4314a75136fb",
+  "c6_envs.py": "00302d89cb5fe97c0d53f66458a63a9851d6122eb4e1378375df2c64b49f15b4",
+  "notice_only_stop.py": "f4caeb8b359b6997759dcccd5870f7717cc019102c3e48e5d812be6ecd5a563e"
+ },
+ "hook": {
+  "commit": "cf098ad24f5019c3f4e8d84cd4f02889602467e3",
+  "sha": "7fb634a01cf0476d8b4f04c00c2fee90f9bb286e884ed59b769cc81119a5b630"
+ },
+ "leak_audit": "44231714929e7e1c426356a184404f3a7495d1f0a1b2a5f46f7f747f6a02ba6f",
+ "order": {
+  "exceptions": 0,
+  "gap": 6,
+  "keys_sha": "ac893d6a33d85d74c25a72d79f83d39901f0c2443d4f6ede3d67312ebd770b16",
+  "seed": "A-order-2026-12-26"
+ },
+ "own": {
+  "A_PROTOCOL.md": "7629577e74253655c565c3deabc17646054512b8499517cc68f91170701c38e6",
+  "a_drive.py": "434de1f50535c40adf156582c0bd33d5c1efec7d07c7966074809a7cc8d84ff8",
+  "a_smoke.py": "10a9fc8469e86a8708ea2f3f33ff7ca2a11492ffe314a22ce8e4a2533bbf39c3"
+ },
+ "smoke": "4f7c708c5b94b3b2293357c7db123a0fa91c50da72ac505a3ba46f8d8a507200"
+}
